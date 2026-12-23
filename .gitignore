@@ -7,11 +7,4 @@ android/local.properties
 *.iml
 __pycache__/
 *.pyc
-
-# Large binaries exceeding GitHub 100 MB limit / local runtime bundles
-models/**/*.gguf
-*.gguf
-*.apk
-android/app/src/main/jniLibs/
-runtime/
 logs/
