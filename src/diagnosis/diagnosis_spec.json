@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "model": {
+    "vlm_relative_path": "models/vlm/SmolVLM-500M-Instruct-Q8_0.gguf",
+    "mmproj_relative_path": "models/projector/mmproj-SmolVLM-500M-Instruct-Q8_0.gguf"
+  },
+  "preprocessing": {
+    "max_dimension_px": 1024,
+    "jpeg_quality": 88,
+    "supported_mime_types": [
+      "image/jpeg",
+      "image/jpg",
+      "image/png",
+      "image/webp",
+      "image/bmp"
+    ],
+    "supported_extensions": [".jpg", ".jpeg", ".png", ".webp", ".bmp"]
+  },
+  "prompts": {
+    "validation": "Classify this image into one of: NOT_PLANT, UNCLEAR, PLANT. First state what you see in one sentence, then write Classification: <CATEGORY>.",
+    "diagnosis": "You are a cautious agricultural plant-health assistant. Analyze ONLY what is visibly present in this plant image.\nRules:\n1. Never invent or guess a disease, symptom, or treatment if none are clearly visible.\n2. If the plant looks healthy or has no obvious disease symptoms, state that no obvious disease symptoms were identified.\n3. Clearly frame any disease name as a visual suspicion, not a confirmed lab diagnosis.\n4. Respond in {language_name} ({language_code}) for the values, but keep the exact uppercase field labels on the left.\n\nRespond using these exact field labels:\nPLANT: <plant or crop name, or Unknown plant>\nHEALTH_STATUS: <HEALTHY_NO_SYMPTOMS or SUSPECTED_DISEASE or UNCLEAR>\nSUSPECTED_DISEASE: <suspected disease name, or None observed>\nVISIBLE_SYMPTOMS: <list of visible symptoms, or No obvious disease symptoms observed>\nEXPLANATION: <brief explanation of what is visible in the image>\nNEXT_STEPS: <practical, safe next steps for the grower>"
+  },
+  "messages": {
+    "non_plant_rejection": "This image does not appear to contain a plant. Please scan or upload a plant image.",
+    "unclear_image_request": "The image is too unclear or low-quality for reliable analysis. Please capture or upload a clearer, well-lit photograph of the plant.",
+    "healthy_no_symptoms": "No obvious disease symptoms were identified in this plant image.",
+    "unsupported_image": "Unsupported or corrupted image file. Please use a valid JPG, JPEG, PNG, WEBP, or BMP image.",
+    "disclaimer": "Note: This result is an AI-generated visual suspicion from an offline model, not a confirmed laboratory or agronomic diagnosis."
+  },
+  "languages": [
+    { "code": "en", "name": "English", "native": "English" },
+    { "code": "hi", "name": "Hindi", "native": "हिन्दी" },
+    { "code": "bn", "name": "Bengali", "native": "বাংলা" },
+    { "code": "es", "name": "Spanish", "native": "Español" },
+    { "code": "fr", "name": "French", "native": "Français" },
+    { "code": "pt", "name": "Portuguese", "native": "Português" },
+    { "code": "ar", "name": "Arabic", "native": "العربية" },
+    { "code": "sw", "name": "Swahili", "native": "Kiswahili" },
+    { "code": "ta", "name": "Tamil", "native": "தமிழ்" },
+    { "code": "te", "name": "Telugu", "native": "తెలుగు" },
+    { "code": "mr", "name": "Marathi", "native": "मराठी" }
+  ]
+}

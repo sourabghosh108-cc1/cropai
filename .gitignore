@@ -1,0 +1,17 @@
+# Build & IDE artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.idea/
+*.iml
+__pycache__/
+*.pyc
+
+# Large binaries exceeding GitHub 100 MB limit / local runtime bundles
+models/**/*.gguf
+*.gguf
+*.apk
+android/app/src/main/jniLibs/
+runtime/
+logs/

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crop Disease AI — Offline Local Diagnosis</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🌿</div>
+      <div>
+        <h1>Crop Disease AI</h1>
+        <p class="subtitle">100% Offline Local Vision-Language Diagnosis (127.0.0.1:5001)</p>
+      </div>
+    </div>
+    <div class="status-group">
+      <span id="serverStatusBadge" class="badge badge-loading">Checking server…</span>
+      <select id="languageSelect" aria-label="Diagnosis language"></select>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card input-card">
+      <h2>1. Scan or Upload Plant Image</h2>
+      <p class="hint">Supports JPG, JPEG, PNG, WEBP, BMP. All processing stays on this PC.</p>
+
+      <div class="controls-row">
+        <label class="btn btn-primary" for="fileInput">
+          📁 Upload Image
+          <input id="fileInput" type="file" accept=".jpg,.jpeg,.png,.webp,.bmp,image/*" hidden />
+        </label>
+        <button id="cameraBtn" type="button" class="btn btn-secondary">📷 Open Camera</button>
+        <button id="voiceCmdBtn" type="button" class="btn btn-outline">🎤 Voice Command</button>
+      </div>
+
+      <div id="cameraBox" class="camera-box hidden">
+        <video id="cameraVideo" autoplay playsinline muted></video>
+        <div class="camera-actions">
+          <button id="captureBtn" type="button" class="btn btn-primary">Capture Photo</button>
+          <button id="closeCameraBtn" type="button" class="btn btn-outline">Close Camera</button>
+        </div>
+      </div>
+
+      <div id="previewBox" class="preview-box hidden">
+        <img id="previewImg" alt="Selected plant preview" />
+        <div class="preview-meta">
+          <span id="imageMetaText"></span>
+          <button id="analyzeBtn" type="button" class="btn btn-primary btn-large">🔍 Analyze Plant</button>
+        </div>
+      </div>
+
+      <div id="voiceStatus" class="info-banner hidden"></div>
+      <div id="errorBanner" class="error-banner hidden" role="alert"></div>
+    </section>
+
+    <section class="card result-card">
+      <div class="result-header">
+        <h2>2. Diagnosis Result</h2>
+        <div class="speech-controls">
+          <button id="speakBtn" type="button" class="btn btn-outline" disabled>🔊 Read Aloud</button>
+          <button id="stopSpeakBtn" type="button" class="btn btn-outline" disabled>⏹ Stop</button>
+        </div>
+      </div>
+
+      <div id="loadingBox" class="loading-box hidden">
+        <div class="spinner" aria-hidden="true"></div>
+        <div>
+          <strong id="loadingTitle">Running local inference…</strong>
+          <p id="loadingDetail">Validating that the image contains a plant…</p>
+        </div>
+      </div>
+
+      <div id="emptyState" class="empty-state">
+        Upload or capture a plant photo, then click <strong>Analyze Plant</strong>.
+      </div>
+
+      <div id="validationRejected" class="warning-box hidden">
+        <h3 id="rejectedTitle">Non-plant image detected</h3>
+        <p id="rejectedMessage"></p>
+        <p id="rejectedObservation" class="muted"></p>
+      </div>
+
+      <div id="diagnosisPanel" class="diagnosis-panel hidden">
+        <div class="diag-grid">
+          <div class="diag-item">
+            <span class="label">Identified Plant</span>
+            <strong id="resPlant">—</strong>
+          </div>
+          <div class="diag-item">
+            <span class="label">Status</span>
+            <strong id="resStatus">—</strong>
+          </div>
+          <div class="diag-item">
+            <span class="label">Suspected Disease (AI Suspicion)</span>
+            <strong id="resDisease">—</strong>
+          </div>
+          <div class="diag-item">
+            <span class="label">Confidence Score</span>
+            <span id="resConfidence" class="muted">Not technically supported (visual VLM suspicion only)</span>
+          </div>
+        </div>
+
+        <div class="diag-block">
+          <h3>Visible Symptoms (Observed)</h3>
+          <p id="resSymptoms"></p>
+        </div>
+
+        <div class="diag-block">
+          <h3>Explanation (Model Findings)</h3>
+          <p id="resExplanation"></p>
+        </div>
+
+        <div class="diag-block">
+          <h3>Recommended Next Steps</h3>
+          <p id="resNextSteps"></p>
+        </div>
+
+        <p id="resDisclaimer" class="disclaimer"></p>
+        <p id="resTiming" class="muted small"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
