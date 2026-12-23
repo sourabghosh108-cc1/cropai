@@ -1,0 +1,8 @@
+com.cropai.app-pngs-0 C:\Users\ACER\Desktop\CropAI\android\app\build\generated\res\pngs\debug
+com.cropai.app-resValues-1 C:\Users\ACER\Desktop\CropAI\android\app\build\generated\res\resValues\debug
+com.cropai.app-updated_navigation_xml-2 C:\Users\ACER\Desktop\CropAI\android\app\build\generated\updated_navigation_xml\debug
+com.cropai.app-packageDebugResources-3 C:\Users\ACER\Desktop\CropAI\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.cropai.app-packageDebugResources-4 C:\Users\ACER\Desktop\CropAI\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.cropai.app-debug-5 C:\Users\ACER\Desktop\CropAI\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.cropai.app-debug-6 C:\Users\ACER\Desktop\CropAI\android\app\src\debug\res
+com.cropai.app-main-7 C:\Users\ACER\Desktop\CropAI\android\app\src\main\res

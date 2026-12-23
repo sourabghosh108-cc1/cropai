@@ -1,0 +1,94 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:2:1-45:12
+INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:2:1-45:12
+INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:2:1-45:12
+INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:2:1-45:12
+	package
+		INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.camera
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:4:5-6:36
+	android:required
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:6:9-33
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:5:9-47
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:8:5-65
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:8:22-62
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:9:5-67
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:9:22-64
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:10:5-71
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:10:22-68
+queries
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:12:5-19:15
+intent#action:name:android.speech.RecognitionService
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:13:9-15:18
+action#android.speech.RecognitionService
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:14:13-72
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:14:21-69
+intent#action:name:android.intent.action.TTS_SERVICE
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:16:9-18:18
+action#android.intent.action.TTS_SERVICE
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:17:13-72
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:17:21-69
+application
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:21:5-43:19
+	android:extractNativeLibs
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:23:9-41
+	android:label
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:24:9-41
+	android:largeHeap
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:25:9-33
+	android:allowBackup
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:22:9-36
+	android:theme
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:27:9-40
+	android:networkSecurityConfig
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:26:9-69
+activity#com.cropai.app.MainActivity
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:29:9-37:20
+	android:screenOrientation
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:32:13-49
+	android:exported
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:31:13-36
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:30:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:33:13-36:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:34:17-69
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:34:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:35:17-77
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:35:27-74
+activity#com.cropai.app.CameraScanActivity
+ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:39:9-42:52
+	android:screenOrientation
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:42:13-49
+	android:exported
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml:40:13-47
+uses-sdk
+INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\ACER\Desktop\CropAI\android\app\src\main\AndroidManifest.xml
